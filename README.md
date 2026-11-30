@@ -18,7 +18,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mmuneebazam/mmuneebazam/main/assets/muneeb-avatar-180.jpg" width="180" alt="Muneeb Azam profile photograph" />
+<img src="https://raw.githubusercontent.com/mmuneebazam/mmuneebazam/main/assets/muneeb-profile.webp" width="220" alt="Muneeb Azam profile photograph" />
 
 **Muneeb Azam**  
 `Odoo Developer · AI Engineer · Full-Stack Developer`
