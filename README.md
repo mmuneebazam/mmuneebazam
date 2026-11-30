@@ -14,10 +14,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05060B,50:0A0E27,100:120A2E&height=60&section=header" width="100%"/>
 
-## 00 — Profile
+## Profile
 
 <table width="100%">
-<tr><td width="180" align="center"><img src="./assets/muneeb-azam-profile.jpg" width="160" alt="Muneeb Azam profile photo" /></td><td>
+<tr><td>
 
 ### Muneeb Azam
 `Odoo Developer · AI Engineer · Full-Stack Developer`
@@ -30,13 +30,13 @@ My approach is to understand the business process first, then build maintainable
 
 </td></tr></table>
 
-## 01 — Neural Signal
+## Neural Signal
 <div align="center"><img src="./assets/neural-network.svg" width="100%" alt="Neural network connecting ERP, AI, backend engineering and automation" /></div>
 
-## 02 — `whoami`
+## `whoami`
 <div align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal profile summary" /></div>
 
-## 03 — Signal
+## Signal
 
 <table width="100%"><tr><td width="50%" valign="top">
 
@@ -58,20 +58,27 @@ My approach is to understand the business process first, then build maintainable
 
 </td></tr></table>
 
-## 04 — Technical Stack
+## Technical Stack
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, JavaScript, TypeScript, HTML, CSS |
-| ERP Development | Odoo ORM, Custom Modules, XML Views, QWeb Reports, Access Rights, Record Rules |
-| Backend & APIs | Node.js, Express, FastAPI, REST APIs |
-| Frontend | React, Next.js, Tailwind CSS, Bootstrap |
-| Databases | PostgreSQL, MongoDB, MySQL |
-| AI & Data | AI API Integration, Prompt Engineering, Hugging Face, LangChain, Vector Databases, NumPy, Pandas |
-| Automation | n8n, Third-party Integrations, Workflow Automation |
-| DevOps & Tools | Git, GitHub, Docker, Linux, VS Code, Postman |
+<table width="100%">
+<tr><td width="160" valign="middle"><strong>Languages &amp; Core</strong></td><td valign="middle"><img src="https://skillicons.dev/icons?i=py,js,ts,html,css&theme=dark" alt="Python JavaScript TypeScript HTML CSS" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>ERP Development</strong></td><td valign="middle"><img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" /> <img src="https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white" /> <img src="https://skillicons.dev/icons?i=postgres,py&theme=dark" alt="PostgreSQL Python" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>Frontend</strong></td><td valign="middle"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="React Next.js Tailwind Bootstrap" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>Backend &amp; APIs</strong></td><td valign="middle"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js Express FastAPI" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>Databases</strong></td><td valign="middle"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" alt="PostgreSQL MongoDB MySQL" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>AI &amp; Data</strong></td><td valign="middle"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch TensorFlow OpenCV" /> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>Automation</strong></td><td valign="middle"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/REST_APIs-0A0E27?style=for-the-badge&logo=fastapi&logoColor=white" /></td></tr>
+<tr><td colspan="2" height="10"></td></tr>
+<tr><td width="160" valign="middle"><strong>Tools &amp; DevOps</strong></td><td valign="middle"><img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark" alt="Git GitHub Docker Linux VS Code Postman" /></td></tr>
+</table>
 
-## 05 — Professional Experience
+## Professional Experience
 
 ### Odoo Developer — Aarsol (Pvt.) Ltd.
 `July 2025 – August 2026` · Islamabad, Pakistan
@@ -91,7 +98,7 @@ My approach is to understand the business process first, then build maintainable
 - Automated routine data processes and third-party API integrations.
 - Collaborated through Git to debug, test, and maintain clean, reliable code.
 
-## 06 — Featured Work
+## Featured Work
 
 <table width="100%">
 <tr>
@@ -149,7 +156,7 @@ Explore additional experiments, development tools, integrations, and learning pr
 </td>
 </tr></table>
 
-## 07 — Education
+## Education
 
 **BS Computer Science / AI Engineering**  
 Riphah International University · `2021 – 2025`  
@@ -157,19 +164,7 @@ Islamabad, Pakistan
 
 Academic focus: AI, Cloud Computing, and System Engineering.
 
-## 08 — GitHub Metrics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mmuneebazam&show_icons=true&theme=tokyonight&bg_color=05060B&title_color=22D3EE&icon_color=A855F7&text_color=E9F8FF&border_color=22D3EE&include_all_commits=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmuneebazam&layout=compact&theme=tokyonight&bg_color=05060B&title_color=22D3EE&text_color=E9F8FF&border_color=22D3EE" alt="Most used languages"/>
-<img src="https://streak-stats.demolab.com?user=mmuneebazam&theme=tokyonight&background=05060B&stroke=22D3EE&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE&border=22D3EE" alt="GitHub contribution streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mmuneebazam&theme=react-dark&bg_color=05060B&color=22D3EE&line=A855F7&point=E9F8FF&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-<img src="https://komarev.com/ghpvc/?username=mmuneebazam&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views"/>
-
-</div>
-
-## 09 — Career Direction
+## Career Direction
 
 ```text
 → Build dependable Odoo ERP solutions
@@ -179,7 +174,7 @@ Academic focus: AI, Cloud Computing, and System Engineering.
 → Deliver software that creates measurable business value
 ```
 
-## 10 — Connect
+## Connect
 
 <div align="center">
 
