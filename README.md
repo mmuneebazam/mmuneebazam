@@ -17,12 +17,12 @@
 ## Profile
 
 <table width="100%">
-<tr><td>
+<tr><td width="180" align="center"><img src="./assets/muneeb-azam-profile.jpg" width="160" alt="Muneeb Azam profile photo" /></td><td>
 
 ### Muneeb Azam
 `Odoo Developer · AI Engineer · Full-Stack Developer`
 
-📍 Faisalabad, Pakistan
+📍 Pakistan
 
 Computer Science graduate focused on **Odoo ERP development, AI engineering, and full-stack application development**. I work across Python backend logic, custom Odoo modules, PostgreSQL data models, REST API integrations, and business workflow automation.
 
