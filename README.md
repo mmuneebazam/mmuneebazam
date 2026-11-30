@@ -16,19 +16,20 @@
 
 ## Profile
 
-<table width="100%">
-<tr><td width="180" align="center"><img src="./assets/muneeb-azam-profile.jpg" width="160" alt="Muneeb Azam profile photo" /></td><td>
+<div align="center">
 
-### Muneeb Azam
+<img src="https://raw.githubusercontent.com/mmuneebazam/mmuneebazam/main/assets/muneeb-avatar-180.jpg" width="180" alt="Muneeb Azam profile photograph" />
+
+**Muneeb Azam**  
 `Odoo Developer · AI Engineer · Full-Stack Developer`
 
 📍 Pakistan
 
+</div>
+
 Computer Science graduate focused on **Odoo ERP development, AI engineering, and full-stack application development**. I work across Python backend logic, custom Odoo modules, PostgreSQL data models, REST API integrations, and business workflow automation.
 
 My approach is to understand the business process first, then build maintainable technical solutions that make the process more reliable and efficient.
-
-</td></tr></table>
 
 ## Neural Signal
 <div align="center"><img src="./assets/neural-network.svg" width="100%" alt="Neural network connecting ERP, AI, backend engineering and automation" /></div>
